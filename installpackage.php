@@ -55,7 +55,7 @@
 
 <tr>
 	<td  style="font-family: Arial, Helvetica, sans-serif; font-size: 7.5pt;">
-		<form style="margin:0px; margin-top:0px;" action="http://search.freefind.com/find.html" method="get" accept-charset="utf-8" target="_self">
+		<form style="margin:0px; margin-top:0px;" action="https://search.freefind.com/find.html" method="get" accept-charset="utf-8" target="_self">
 		<input type="hidden" name="si" value="38829622" />
 		<input type="hidden" name="pid" value="r" />
 		<input type="hidden" name="n" value="0" />
